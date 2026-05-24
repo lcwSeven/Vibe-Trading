@@ -322,7 +322,7 @@ const en = {
   zooRunning: "Running…",
   zooPeriod: "Period",
   zooTop: "Top",
-  zooSingleAssetHint: "Try `sp500` or `csi300` for a meaningful cross-sectional IC.",
+  zooSingleAssetHint: "Try `equity_us` or `equity_cn` for a meaningful cross-sectional IC.",
   zooBenchDescLong: "Computes IC / IR for every alpha in the selected zoo over the chosen universe and period, then bucketizes them as alive / reversed / dead.",
 
   // New keys — Compare

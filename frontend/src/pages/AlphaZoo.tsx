@@ -85,9 +85,9 @@ function buildZooCards(t: Record<string, string>): ZooCard[] {
 
 function buildUniverseOptions(t: Record<string, string>) {
   return [
-    { value: "csi300", label: t.zooUniverseCSI300 },
-    { value: "sp500", label: t.zooUniverseSP500 },
-    { value: "btc-usdt", label: t.zooUniverseBTC },
+    { value: "equity_cn", label: t.zooUniverseCSI300 },
+    { value: "equity_us", label: t.zooUniverseSP500 },
+    { value: "crypto", label: t.zooUniverseBTC },
   ];
 }
 
@@ -587,7 +587,7 @@ function BenchView() {
     const q = new URLSearchParams(locSearch);
     return {
       zoo: q.get("zoo") || "alpha101",
-      universe: q.get("universe") || "csi300",
+      universe: q.get("universe") || "equity_cn",
       period: q.get("period") || "2020-2025",
       top: Number(q.get("top") || "20"),
     };

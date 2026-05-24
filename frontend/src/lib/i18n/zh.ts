@@ -322,7 +322,7 @@ const zh = {
   zooRunning: "运行中…",
   zooPeriod: "期间",
   zooTop: "排名",
-  zooSingleAssetHint: "请尝试 `sp500` 或 `csi300` 以获取有意义的横截面 IC。",
+  zooSingleAssetHint: "请尝试 `equity_us` 或 `equity_cn` 以获取有意义的横截面 IC。",
   zooBenchDescLong: "计算所选 Zoo 中每个 alpha 在指定股票池和期间上的 IC / IR，然后将其分为有效 / 反转 / 无效。",
 
   // New keys — Compare
